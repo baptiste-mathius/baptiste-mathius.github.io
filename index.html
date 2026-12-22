@@ -237,7 +237,10 @@
   }
   .parcours-grid.visible { display: grid; }
   #tab-diplomes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); }
-  #tab-alternance { grid-template-columns: minmax(0, 680px); }
+  #tab-alternance {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    align-items: start;
+  }
 
   .card {
     background: var(--surface);
@@ -492,9 +495,9 @@
   <div class="hero-blob blob2"></div>
   <div class="hero-blob blob3"></div>
   <div class="hero-inner">
-    <span class="hero-label">Alternant · Infrastructure &amp; Cybersécurité</span>
+    <span class="hero-label">Alternant · Infrastructures et cybersécurité</span>
     <h1 class="hero-name">Baptiste<br><em>Mathius</em></h1>
-    <p class="hero-sub">Depuis septembre 2026, je suis administrateur d’infrastructures systèmes et réseaux en alternance chez Pilliot Assurances à Aire-sur-la-Lys.</p>
+    <p class="hero-sub">Depuis septembre 2026, je suis administrateur d’infrastructures systèmes et réseaux en alternance chez Pilliot Assurances, à Aire-sur-la-Lys.</p>
     <div class="hero-actions">
       <a href="https://drive.google.com/file/d/1x75D1LMUI_7pofwE9KLNUTeq5wVY53QE/view?usp=sharing" class="btn-primary" target="_blank"><i class="fa fa-download"></i> Mon CV</a>
       <a href="#contact" class="btn-ghost">Me contacter</a>
@@ -514,8 +517,8 @@
       <div class="about-text">
         <p class="section-label">À propos de moi</p>
         <h2 class="section-title">Administrateur d’infrastructures systèmes et réseaux</h2>
-        <p>Je prépare le mastère professionnel MICSI au CESI d’Arras en alternance au sein du service informatique de Pilliot Assurances à Aire-sur-la-Lys.</p>
-        <p>Après mon BTS SIO option SISR, j’ai obtenu mon Bachelor AIS en 2026 à l’Ensemble Saint-Luc de Cambrai. Lors de ma première alternance à Somain, j’ai notamment déployé des images Windows avec WDS et MDT, mis en place des stratégies de groupe et participé à la gestion du parc informatique.</p>
+        <p>Je prépare le mastère professionnel MICSI au CESI d’Arras. J’effectue mon alternance au sein du service informatique de Pilliot Assurances.</p>
+        <p>Après mon BTS SIO (option SISR), j’ai obtenu mon bachelor AIS en 2026 à l’Ensemble Saint-Luc de Cambrai. Lors de ma première alternance à Somain, j’ai notamment participé à la gestion du parc informatique et à la migration des postes vers Windows 11.</p>
       </div>
     </div>
   </div>
@@ -527,20 +530,20 @@
 <section id="qualification">
   <div class="section-inner">
     <p class="section-label">Mon parcours</p>
-    <h2 class="section-title">Formation &amp; Expériences</h2>
+    <h2 class="section-title">Formation et expériences</h2>
 
     <div class="parcours-tabs">
       <button class="tab-btn active" data-tab="diplomes">Diplômes</button>
       <button class="tab-btn" data-tab="alternance">Alternance</button>
-      <button class="tab-btn" data-tab="stages">Stages BTS</button>
-      <button class="tab-btn" data-tab="pro">Expérience pro</button>
+      <button class="tab-btn" data-tab="stages">Stages de BTS</button>
+      <button class="tab-btn" data-tab="pro">Autres expériences</button>
       <button class="tab-btn" data-tab="benevolat">Bénévolat</button>
     </div>
 
     <!-- Diplômes -->
     <div class="parcours-grid visible" id="tab-diplomes">
       <div class="card card-diplome">
-        <p class="card-period">2026 — Aujourd’hui</p>
+        <p class="card-period">2026 — aujourd’hui</p>
         <h3 class="card-title">Mastère professionnel MICSI</h3>
         <p class="card-org">CESI · Arras</p>
         <p class="card-body">Manager en infrastructures et cybersécurité des systèmes d’information.</p>
@@ -553,21 +556,24 @@
         <p class="card-period">2025 — 2026</p>
         <h3 class="card-title">Bachelor AIS</h3>
         <p class="card-org">Ensemble Saint-Luc · Cambrai</p>
-        <p class="card-body">Bachelor Administrateur Infrastructure Sécurisée en alternance.</p>
-        <div class="card-tags"><span class="tag">Obtenu</span><span class="tag">Alternance</span></div>
+        <p class="card-body">Titre professionnel d’administrateur d’infrastructures sécurisées.</p>
+        <div class="card-tags">
+          <span class="tag">Obtenu</span><span class="tag">Alternance</span>
+          <a class="tag" href="https://www.francecompetences.fr/recherche/rncp/37680/" target="_blank" rel="noopener">RNCP37680 · Niveau 6</a>
+        </div>
       </div>
       <div class="card card-diplome">
         <p class="card-period">2023 — 2025</p>
         <h3 class="card-title">BTS SIO — SISR</h3>
         <p class="card-org">Ensemble Saint-Luc · Cambrai</p>
-        <p class="card-body">BTS Services Informatiques aux Organisations, option Solutions d'Infrastructure, Systèmes et Réseaux.</p>
+        <p class="card-body">Services informatiques aux organisations, option « Solutions d’infrastructure, systèmes et réseaux ».</p>
         <div class="card-tags"><span class="tag">Obtenu</span><span class="tag">SISR</span></div>
       </div>
       <div class="card card-diplome">
         <p class="card-period">2020 — 2023</p>
         <h3 class="card-title">Baccalauréat général</h3>
         <p class="card-org">Lycée Paul Duez · Cambrai</p>
-        <p class="card-body">Spécialités Mathématiques et NSI (Numérique et Sciences Informatiques). Mention Assez Bien.</p>
+        <p class="card-body">Spécialités « Mathématiques » et « Numérique et sciences informatiques » (NSI). Mention assez bien.</p>
         <div class="card-tags"><span class="tag">Mention AB</span><span class="tag">Maths · NSI</span></div>
       </div>
     </div>
@@ -575,15 +581,15 @@
     <!-- Alternance -->
     <div class="parcours-grid" id="tab-alternance">
       <div class="card card-alternance">
-        <p class="card-period">Septembre 2026 — Aujourd’hui</p>
+        <p class="card-period">Septembre 2026 — aujourd’hui</p>
         <h3 class="card-title">Pilliot Assurances · Aire-sur-la-Lys</h3>
         <p class="card-org">Service informatique — Administrateur d’infrastructures systèmes et réseaux</p>
         <!-- Activités chez Pilliot Assurances : ajouter ici un paragraphe <p class="card-body">…</p> -->
       </div>
       <div class="card card-alternance">
         <p class="card-period">2025 — 2026</p>
-        <h3 class="card-title">Ensemble Scolaire Notre-Dame de La Renaissance – Hélène Boucher</h3>
-        <p class="card-org">Service Informatique · Somain</p>
+        <h3 class="card-title">Ensemble scolaire Notre-Dame de la Renaissance – Hélène Boucher</h3>
+        <p class="card-org">Service informatique · Somain</p>
         <div class="card-tags" style="margin-bottom:.9rem">
           <span class="tag">Windows Server</span><span class="tag">Active Directory</span><span class="tag">DNS / DHCP</span>
           <span class="tag">WDS / MDT</span><span class="tag">GPO · KoXo</span><span class="tag">GLPI</span>
@@ -591,10 +597,10 @@
           <span class="tag">Aruba Instant On</span><span class="tag">Jamf School</span><span class="tag">Apple School Manager</span>
           <span class="tag">Office 365</span><span class="tag">Mailinblack</span><span class="tag">Support N1/N2</span>
         </div>
-        <p class="card-body">J’étais chargé de l’administration de l’infrastructure informatique, de la gestion du parc et du support aux utilisateurs.<br>
-          J’ai déployé de nouvelles images avec WDS et MDT, migré les postes vers Windows 11 et mis en place des GPO pour renforcer la sécurité et optimiser la gestion des ressources. J’ai également administré la téléphonie IP avec 3CX.<br>
-          J’ai déployé Mailinblack pour sécuriser les messageries et géré la solution Sophos.<br>
-          Le service a mis en place GLPI pour le suivi des demandes de support et l’inventaire du parc. J’ai aussi participé au lancement de Jamf School et d’Apple School Manager pour la gestion des appareils Apple de l’établissement.
+        <p class="card-body">J’administrais l’infrastructure de l’établissement et gérais le parc informatique. J’assurais aussi l’assistance aux utilisateurs.<br>
+          J’ai utilisé WDS et MDT pour déployer de nouvelles images système. J’ai pris en charge la migration des postes vers Windows 11. J’ai configuré des stratégies de groupe (GPO) pour renforcer la sécurité et simplifier la gestion des ressources.<br>
+          J’ai également administré la téléphonie IP avec 3CX, géré la solution Sophos et déployé Mailinblack pour protéger la messagerie.<br>
+          Le service informatique a mis en place GLPI pour suivre les demandes d’assistance et inventorier le parc. J’ai participé au déploiement de Jamf School et d’Apple School Manager pour gérer les appareils Apple de l’établissement.
         </p>
       </div>
     </div>
@@ -602,91 +608,81 @@
     <!-- Stages -->
     <div class="parcours-grid" id="tab-stages">
       <div class="card card-stage">
-        <p class="card-period">Janv. — Fév. 2025</p>
-        <h3 class="card-title">Cathelain Hermies</h3>
-        <p class="card-org">Service Informatique — Stage 2ème année</p>
+        <p class="card-period">Janvier — février 2025</p>
+        <h3 class="card-title">Cathelain · Hermies</h3>
+        <p class="card-org">Service informatique — Stage de deuxième année</p>
         <div class="card-tags" style="margin-bottom:.9rem">
           <span class="tag">Support</span><span class="tag">Masterisation</span><span class="tag">Intune</span>
           <span class="tag">Barco · Polycom</span><span class="tag">QNAP</span>
         </div>
-        <p class="card-body">Pendant 1 mois au sein du Service informatique de Cathelain,
-          différentes tâches m'étaient confiées comme du support, de la mise en place de poste, 
-          la migration de données pour enrollement InTune, l'optimisation de la baie et la mise en 
-          place de serveur NAS QNAP pour du stockage en local.</p>
+        <p class="card-body">Pendant ce stage d’un mois, j’ai aidé les utilisateurs et installé des postes de travail. J’ai aussi migré leurs données pour préparer l’enrôlement des postes dans Microsoft Intune.<br>
+          J’ai réorganisé la baie informatique et installé un serveur NAS QNAP pour le stockage local des données.</p>
       </div>
       <div class="card card-stage">
-        <p class="card-period">Mai — Juin 2024</p>
+        <p class="card-period">Mai — juin 2024</p>
         <h3 class="card-title">Riccobono Technology (anciennement Lenglet Imprimeurs)</h3>
-        <p class="card-org">Service Informatique — Stage 1ère année</p>
+        <p class="card-org">Service informatique — Stage de première année</p>
         <div class="card-tags" style="margin-bottom:.9rem">
           <span class="tag">TrueNAS</span><span class="tag">Support</span><span class="tag">Windows</span>
           <span class="tag">Office 365</span><span class="tag">Réseau</span>
         </div>
-        <p class="card-body">Pendant 1 mois au sein du Service informatique de l'imprimerie Lenglet,
-          différentes tâches m'ont été confiées comme la remise en service de 3 serveurs NAS rackable dans la baie,
-          la mise en place de backup et réplication sur un NAS hors ligne afin que les plans des bobines soient stockés dans l'usine.
-          Mise en place de borne Wi-Fi pour la maintenance avec douchette relié par MAC Address.
-        </p>
+        <p class="card-body">Au cours de ce stage d’un mois, j’ai remis en service trois serveurs NAS montés en baie. Pour conserver les plans des bobines sur le site de production, j’ai mis en place des sauvegardes et une réplication vers un NAS hors ligne.<br>
+          J’ai également installé une borne Wi-Fi pour l’équipe de maintenance et configuré la connexion d’un lecteur de codes-barres à l’aide de son adresse MAC.</p>
       </div>
     </div>
 
     <!-- Expérience pro -->
     <div class="parcours-grid" id="tab-pro">
       <div class="card card-pro">
-        <p class="card-period">Août 2024 &amp; Août 2025</p>
+        <p class="card-period">Août 2024 et août 2025</p>
         <h3 class="card-title">Riccobono Technology (anciennement Lenglet Imprimeurs)</h3>
-        <p class="card-org">Raillencourt-Saint-Olle</p>
-        <p class="card-body">Manutentionnaire &amp; nettoyage groupe d'impression.</p>
+        <p class="card-org">Raillencourt-Sainte-Olle</p>
+        <p class="card-body">J’ai effectué des travaux de manutention et nettoyé le groupe d’impression.</p>
       </div>
       <div class="card card-pro">
         <p class="card-period">Juillet 2024</p>
         <h3 class="card-title">Terre de Jeux 2024</h3>
-        <p class="card-org">Communauté d'Agglomération de Cambrai · Niergnies</p>
-        <p class="card-body">Animation jeux sportifs dans le cadre des Jeux Olympiques de Paris 2024.</p>
+        <p class="card-org">Communauté d’agglomération de Cambrai · Niergnies</p>
+        <p class="card-body">J’ai animé des jeux sportifs à l’occasion des Jeux olympiques de Paris 2024.</p>
       </div>
     </div>
 
     <!-- Bénévolat -->
     <div class="parcours-grid" id="tab-benevolat">
       <div class="card card-benevolat">
-        <p class="card-period">Août 2025 — Aujourd'hui</p>
+        <p class="card-period">Août 2025 — aujourd’hui</p>
         <h3 class="card-title">Football Club Provillois</h3>
-        <p class="card-org">Responsable catégorie U13</p>
-        <p class="card-body">Encadrement et animation des entraînements de la catégorie U13.
-        <br>Introduction des notions plus complexe (tactiques, placements et transitions).
-        <br>Encadrement d’adolescents : autorité, pédagogie et écoute.
-        <br>Gestion de l’évolution individuelle des joueurs (postes, progression).
-        </p>
+        <p class="card-org">Responsable de la catégorie U13</p>
+        <p class="card-body">J’encadre les joueurs U13 et j’anime leurs entraînements.<br>
+          Je les aide à perfectionner leur placement et à mieux gérer les transitions entre l’attaque et la défense.<br>
+          Je suis la progression de chaque joueur aux différents postes.<br>
+          Je veille au respect des consignes tout en restant à l’écoute du groupe.</p>
        <div class="card-tags"><span class="tag">Travail d’équipe</span></div>
         <div class="card-tags"><span class="tag">Leadership</span></div>
-        <div class="card-tags"><span class="tag">Organisation & rigueur</span></div>
+        <div class="card-tags"><span class="tag">Organisation et rigueur</span></div>
       </div>
       <div class="card card-benevolat">
-        <p class="card-period">Août 2024 — Juin 2025</p>
+        <p class="card-period">Août 2024 — juin 2025</p>
         <h3 class="card-title">Football Club Provillois</h3>
-        <p class="card-org">Responsable catégorie U11</p>
-        <p class="card-body">Encadrement de la catégorie U11 pour la saison 2024-2025.
-          <br>Introduction des premières notions tactiques simples.
-          <br>Préparation et gestion de matchs U11.
-        </p>
+        <p class="card-org">Responsable de la catégorie U11</p>
+        <p class="card-body">J’ai encadré les U11 pendant la saison 2024-2025.<br>
+          J’ai enseigné aux joueurs les bases de la tactique.<br>
+          J’ai préparé les matchs et encadré l’équipe pendant les rencontres.</p>
         <div class="card-tags"><span class="tag">Travail d’équipe</span></div>
         <div class="card-tags"><span class="tag">Leadership</span></div>
-        <div class="card-tags"><span class="tag">Organisation & rigueur</span></div>
+        <div class="card-tags"><span class="tag">Organisation et rigueur</span></div>
         <div class="card-tags"><span class="tag">Adaptation à différents publics</span></div>
       </div>
       <div class="card card-benevolat">
-        <p class="card-period">Août 2023 — Juin 2024</p>
+        <p class="card-period">Août 2023 — juin 2024</p>
         <h3 class="card-title">Football Club Provillois</h3>
-        <p class="card-org">Responsable catégorie Débutants</p>
-        <p class="card-body">Encadrement de la catégorie débutants pour la saison 2023-2024.
-          <br> Organisation de plateaux u8-u9. 
-          <br>Introduction aux valeurs sportives (respect, fair-play, écoute)
-          <br>Apprentissage des bases du football adapté aux plus jeunes.
-          <br>Gestion de groupes très jeunes, nécessitant patience et accompagnement individuel.
-        </p>
+        <p class="card-org">Responsable de la catégorie des débutants</p>
+        <p class="card-body">J’ai encadré les débutants pendant la saison 2023-2024 et organisé des plateaux pour les catégories U8 et U9.<br>
+          J’ai appris aux enfants les bases du football en adaptant les exercices à leur âge et au rythme de chacun.<br>
+          J’ai encouragé le respect des autres, l’écoute et le fair-play.</p>
         <div class="card-tags"><span class="tag">Travail d’équipe</span></div>
         <div class="card-tags"><span class="tag">Leadership</span></div>
-        <div class="card-tags"><span class="tag">Organisation & rigueur</span></div>
+        <div class="card-tags"><span class="tag">Organisation et rigueur</span></div>
         <div class="card-tags"><span class="tag">Pédagogie</span></div>
       </div>
     </div>
@@ -699,7 +695,7 @@
 <!-- COMPÉTENCES -->
 <section id="skill">
   <div class="section-inner">
-    <h2 class="section-title">Compétences &amp; Certifications</h2>
+    <h2 class="section-title">Compétences et certifications</h2>
 
     <div class="certif-row">
       <a class="certif-link" href="img/certif_anssi.pdf" target="_blank"><i class="fa fa-file-pdf"></i> ANSSI</a>
@@ -711,14 +707,14 @@
       <div class="skill-card">
         <h3 class="skill-card-title">Systèmes d’exploitation</h3>
         <div class="card-tags">
-          <span class="tag">Windows 10 &amp; 11</span>
+          <span class="tag">Windows 10 et 11</span>
           <span class="tag">Windows Server 2022</span>
           <span class="tag">Windows Server 2019</span>
           <span class="tag">Windows Server 2016</span>
           <span class="tag">Debian</span>
           <span class="tag">Ubuntu</span>
           <span class="tag">Linux Mint 22</span>
-          <span class="tag">Kali</span>
+          <span class="tag">Kali Linux</span>
         </div>
       </div>
       <div class="skill-card">
@@ -736,7 +732,7 @@
       <div class="skill-card">
         <h3 class="skill-card-title">Réseaux</h3>
         <div class="card-tags">
-          <span class="tag">VLAN &amp; Inter-VLAN</span>
+          <span class="tag">VLAN et routage inter-VLAN</span>
           <span class="tag">OSPF</span>
           <span class="tag">STP</span>
           <span class="tag">HSRP</span>
@@ -801,9 +797,9 @@
       <div class="skill-card">
         <h3 class="skill-card-title">Bureautique et gestion de projet</h3>
         <div class="card-tags">
-          <span class="tag">Pack Office 365</span>
+          <span class="tag">Office 365</span>
           <span class="tag">GanttProject</span>
-          <span class="tag">Draw.io</span>
+          <span class="tag">draw.io</span>
         </div>
       </div>
     </div>
@@ -839,7 +835,7 @@
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="securite" href="img/BTS2/TP-B2-Proxy_Squid.pdf" target="_blank" rel="noopener">
-        <h3 class="project-card-title">Proxy Squid</h3>
+        <h3 class="project-card-title">Serveur proxy Squid</h3>
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="securite" href="img/BTS1/TP_B3_Chiffrement.pdf" target="_blank" rel="noopener">
@@ -853,11 +849,11 @@
 
       <!-- Systèmes -->
       <a class="project-card" data-category="systemes" href="img/BTS2/TP-AD_Replication.pdf" target="_blank" rel="noopener">
-        <h3 class="project-card-title">Réplication Active Directory</h3>
+        <h3 class="project-card-title">Réplication dans Active Directory</h3>
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="systemes" href="img/BTS1/TP_B3_Wserver_gestion_droit_privilege.pdf" target="_blank" rel="noopener">
-        <h3 class="project-card-title">Gestion des droits et privilèges</h3>
+        <h3 class="project-card-title">Gestion des droits et des privilèges</h3>
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="systemes" href="img/BTS1/TD_B1_DNS.pdf" target="_blank" rel="noopener">
@@ -865,7 +861,7 @@
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="systemes" href="img/BTS1/TP_B2_DFS.pdf" target="_blank" rel="noopener">
-        <h3 class="project-card-title">Système de fichiers distribués (DFS)</h3>
+        <h3 class="project-card-title">Système de fichiers distribué (DFS)</h3>
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="systemes" href="img/BTS2/TP – DFS-GPO.pdf" target="_blank" rel="noopener">
@@ -891,7 +887,7 @@
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="reseaux" href="img/BTS2/B3-STP-MATHIUS-Baptiste.pdf" target="_blank" rel="noopener">
-        <h3 class="project-card-title">Spanning Tree (STP)</h3>
+        <h3 class="project-card-title">Protocole Spanning Tree (STP)</h3>
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="reseaux" href="img/BTS1/B2-VTP-Baptiste-Ugo.pdf" target="_blank" rel="noopener">
@@ -909,7 +905,7 @@
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="exploitation" href="img/BTS2/Documentation Ansible.pdf" target="_blank" rel="noopener">
-        <h3 class="project-card-title">Documentation Ansible</h3>
+        <h3 class="project-card-title">Documentation sur Ansible</h3>
         <span class="project-card-link">Voir le TP (PDF) <i class="fa fa-arrow-right" aria-hidden="true"></i></span>
       </a>
       <a class="project-card" data-category="exploitation" href="img/BTS1/B2-GLPI.pdf" target="_blank" rel="noopener">
@@ -943,7 +939,7 @@
       <div class="contact-item">
         <div class="contact-icon"><i class="fa fa-envelope"></i></div>
         <div class="contact-detail">
-          <div style="font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.2rem">Email</div>
+          <div style="font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.2rem">E-mail</div>
           <a href="mailto:baptiste.mathius@icloud.com">baptiste.mathius@icloud.com</a>
         </div>
       </div>
